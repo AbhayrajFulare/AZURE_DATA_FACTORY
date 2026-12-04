@@ -1,0 +1,16 @@
+{
+	"name": "abhayrajxadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0d9ebc6b-ea61-44c4-a70e-be13bd3ae665",
+		"tenantId": "d8ddb72f-a3c2-410e-970d-7a65f35323c9"
+	}
+}
