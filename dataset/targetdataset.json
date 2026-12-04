@@ -10,7 +10,7 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobStorageLocation",
-				"folderPath": "landing/processed_orders",
+				"folderPath": "landing/processed_orders/2026/12/04",
 				"container": "insert"
 			},
 			"columnDelimiter": ",",
