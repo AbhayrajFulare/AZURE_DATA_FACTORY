@@ -142,7 +142,8 @@
 		],
 		"parameters": {
 			"source_folder": {
-				"type": "string"
+				"type": "string",
+				"defaultValue": "/sales/daily/"
 			},
 			"sink_folder": {
 				"type": "string",
