@@ -3,8 +3,7 @@
 	"properties": {
 		"parameters": {
 			"source_folder": {
-				"type": "string",
-				"defaultValue": "/sales/daily/"
+				"type": "string"
 			},
 			"sink_folder": {
 				"type": "string",
