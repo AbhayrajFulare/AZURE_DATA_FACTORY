@@ -22,8 +22,7 @@
 							"folder_path": {
 								"value": "@pipeline().parameters.source_folder",
 								"type": "Expression"
-							},
-							"file_name": "'"
+							}
 						}
 					},
 					"fieldList": [
